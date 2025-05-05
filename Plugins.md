@@ -1,5 +1,3 @@
-# Plugin System Overview
-
 The server uses a flexible plugin system to extend and customize functionality. Plugins are JavaScript functions that can be enabled or disabled, prioritized through an `order` property, and execute specific logic based on the server's input and global context.
 
 ## Plugin Structure
