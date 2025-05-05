@@ -1,4 +1,3 @@
-# Configuration
 
 The server configuration is located in a JSON file at config/local.json and is divided into several sections.
 
