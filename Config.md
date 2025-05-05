@@ -28,6 +28,8 @@ If set to false, the application operates in a single-tenant mode, meaning that 
 
 See the [Multi Tenancy](https://github.com/quentintaranpino/nostrcheck-server/wiki/Multi-Tenancy) section for more information on how to set up and manage multi-tenancy.
 
+![image](https://github.com/user-attachments/assets/10b0acf4-b2bd-4652-aec3-f3a6dbeabb28)
+
 ## Auto login
 
 ```json
