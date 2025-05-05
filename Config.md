@@ -4,7 +4,8 @@ The server configuration is located in a JSON file at config/local.json and is d
 
 Many of these parameters can be managed directly from the settings screen in the administration panel. This provides a user-friendly interface for adjusting the server configuration without having to manually edit the JSON file.
 
-![image](https://github.com/quentintaranpino/nostrcheck-api-ts/assets/125748180/913e05f8-dfdf-4f73-ab75-f842776ef620)
+![image](https://github.com/user-attachments/assets/8f85991e-fe57-4d86-afed-83a51d0ebf55)
+
 
 
 ## Environment
@@ -26,6 +27,8 @@ This setting determines whether the application supports multi-tenancy. If set t
 If set to false, the application operates in a single-tenant mode, meaning that all domains share the same environment and configuration.
 
 See the [Multi Tenancy](https://github.com/quentintaranpino/nostrcheck-server/wiki/Multi-Tenancy) section for more information on how to set up and manage multi-tenancy.
+
+![image](https://github.com/user-attachments/assets/10b0acf4-b2bd-4652-aec3-f3a6dbeabb28)
 
 ## Auto login
 
